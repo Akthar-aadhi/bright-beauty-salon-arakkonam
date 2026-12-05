@@ -1,9 +1,3 @@
-# Bright & Beauty Salon – website
+# caniuse-lite
 
-React + Vite + Framer Motion (LazyMotion). Fonts (self-hosted): Cormorant Garamond + Manrope.
-
-    npm install
-    npm run dev      # development
-    npm run build    # production build -> dist/
-
-Swap photos by replacing files in `src/assets/images/` (same filenames). Business details, services and reviews live in `src/data/site.js`.
+A smaller version of caniuse-db, with only the essentials!
